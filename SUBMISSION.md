@@ -2,9 +2,9 @@
 
 - **Problem Number & Title:** Problem 4 - AI Voice Agent Safety & Invariant Verification
 - **Candidate Name:** Priyanshu Gupta
-- **Institution & Roll Identifier:** VIT Bhopal University - [YOUR COLLEGE ROLL NUMBER]
-- **GitHub Repository Link:** [GITHUB REPOSITORY URL]
-- **Target Commit Hash:** [FINAL COMMIT SHA]
+- **Institution & Roll Identifier:** VIT Bhopal University - 23BCE10228
+- **GitHub Repository Link:**  https://github.com/PRIYANSHU2569/voiceguard-yubi-challenge
+- **Target Commit Hash:** 6410ec28b39eb972290fa286c04d6fa99e9da92c
 
 ## 1. Problem Definition
 
